@@ -412,7 +412,7 @@
 
   <div class="statusline">
     <span class="pill"><i class="dot"></i>비서 4명 가동 중</span>
-    <span class="pill">2026-11-28 (토)</span>
+    <span class="pill" id="todayFull">2026-11-29 (일)</span>
   </div>
 
   <div class="modes" id="modes">
@@ -469,28 +469,32 @@
   <!-- ============ 회의실 ============ -->
   <section class="panel" id="panel-meeting">
     <div class="card">
-      <h2>오늘의 브리핑 · 11월 28일 (토)</h2>
+      <h2>오늘의 브리핑 · <span id="todayMD">11월 29일 (일)</span></h2>
       <p>아침 회의에서 확인한 순서대로 움직입니다.</p>
       <div style="margin-top:10px">
         <div class="sched">
           <span class="time">08:00</span>
-          <div class="what">스레드 오전 소통 시작<small>@bobo7781 · 오전 20명 팔로우·답글 (반말, 1~2줄)</small></div>
+          <div class="what">스레드 오전 소통 <b>25명 완료</b><small>@bobo7781 197명 · 반말 1~2줄</small></div>
         </div>
         <div class="sched">
           <span class="time">09:00</span>
-          <div class="what">블로그 초안 작성 → 임시저장<small>엔동이 초안 + 제미나이 검수 · 발행은 보람 님 손에서</small></div>
+          <div class="what">블로그 초안 <b>2건 임시저장 완료</b><small>나트랑 VP뱅크 · 12월 달라지는 제도·돈 달력 · 발행은 보람 님 손에서</small></div>
         </div>
         <div class="sched">
-          <span class="time">09:45</span>
-          <div class="what">서울오빠 출석체크<small>11,250P · 오전 루틴의 마무리</small></div>
+          <span class="time">09:49</span>
+          <div class="what">서울오빠 출석체크 <b>완료</b><small>11,350P · 411회 · 서울오빠지수 16,988</small></div>
         </div>
         <div class="sched">
-          <span class="time">15:30</span>
-          <div class="what">수빈대리 결혼식<small>오후 일정은 이 한 건만 잡혀 있습니다</small></div>
+          <span class="time">12:00</span>
+          <div class="what">수진시티 집들이 (어린이대공원)<small>12:00~13:00 · 오후 일정은 이 한 건</small></div>
         </div>
         <div class="sched">
-          <span class="time">23:59</span>
-          <div class="what">오늘클립 보너스 마감<small>392명 · 오늘 안에 마무리해야 하는 유일한 마감</small></div>
+          <span class="time todo">20:00</span>
+          <div class="what">스레드 저녁 소통 15명<small>반말 1~2줄 · 맞팔은 스하링 🤍</small></div>
+        </div>
+        <div class="sched">
+          <span class="time todo">21:00</span>
+          <div class="what">@rami_tamin 소통<small>인스타 1,099명</small></div>
         </div>
       </div>
     </div>
@@ -502,15 +506,15 @@
         <div class="item">
           <div class="avatar">📝</div>
           <div class="body">
-            <div class="name">블로그실 <small>준비 완료</small></div>
-            <div class="desc">어제 251회(+83.2%)로 올라왔습니다. 오늘 09:00 초안은 <b>비슷한 결로 한 편 더</b> 가는 게 좋겠습니다.</div>
+            <div class="name">블로그실 <small>2건 임시저장</small></div>
+            <div class="desc">어제 조회 <b>208회</b>. 오늘 초안 2건(<b>나트랑 VP뱅크</b>·<b>12월 달라지는 제도·돈 달력</b>)을 임시저장해 뒀습니다. 발행만 남았습니다.</div>
           </div>
         </div>
         <div class="item">
           <div class="avatar">🧵</div>
           <div class="body">
-            <div class="name">스레드·인스타실 <small>08:00 대기</small></div>
-            <div class="desc">@bobo7781 168명 / @rami_tamin 1,097명. 08:00과 20:00, 21:00 소통 창은 그대로 지킵니다.</div>
+            <div class="name">스레드·인스타실 <small>오전 소통 완료</small></div>
+            <div class="desc">@bobo7781 <b>197명</b> / @rami_tamin <b>1,099명</b>. 오전 25명 소통을 마쳤고, 남은 창은 20:00과 21:00입니다.</div>
           </div>
         </div>
         <div class="item">
@@ -523,8 +527,8 @@
         <div class="item">
           <div class="avatar">🎨</div>
           <div class="body">
-            <div class="name">리틀리·클립실 <small>마감 임박</small></div>
-            <div class="desc">리틀리 프로필은 세팅 완료. 오늘클립 392명 보너스는 <b>오늘 23:59</b>까지입니다.</div>
+            <div class="name">리틀리·클립실 <small>마감 지남</small></div>
+            <div class="desc">리틀리 프로필은 세팅 완료. 오늘클립 392명 보너스는 <b>11-28 23:59</b>로 마감됐고, 오늘 클립 재생은 1회입니다.</div>
           </div>
         </div>
       </div>
@@ -542,11 +546,11 @@
           <div class="avatar">🐷</div>
           <div class="body">
             <div class="name">📝 블로그실 <small>콩이</small></div>
-            <div class="desc">네이버 「오늘을 채우는 작은 순간들♡」 · 어제 조회 <b>251회</b> <em style="font-style:normal;color:#D2738A">+83.2%</em></div>
+            <div class="desc">네이버 「오늘을 채우는 작은 순간들♡」 · 어제 조회 <b>208회</b></div>
             <div class="mini">
-              <div class="track"><div class="fill" style="width:83%"></div></div>
+              <div class="track"><div class="fill sage" style="width:100%"></div></div>
             </div>
-            <div class="meta">매일 09:00 초안 · 엔동이 + 제미나이 검수 · 임시저장까지만</div>
+            <div class="meta">오늘 임시저장 2건 완료 · 엔동이 + 제미나이 검수 · 발행은 보람 님</div>
           </div>
         </div>
 
@@ -554,11 +558,11 @@
           <div class="avatar">🐰</div>
           <div class="body">
             <div class="name">🧵 스레드·인스타실 <small>몽실</small></div>
-            <div class="desc">@bobo7781 <b>168명</b> · 목표 1,000명 (16.8%)<br>@rami_tamin <b>1,097명</b></div>
+            <div class="desc">@bobo7781 <b>197명</b> · 목표 1,000명 (19.7%)<br>@rami_tamin <b>1,099명</b></div>
             <div class="mini">
-              <div class="track"><div class="fill" style="width:16.8%"></div></div>
+              <div class="track"><div class="fill" style="width:19.7%"></div></div>
             </div>
-            <div class="meta">소통 08:00 / 20:00 · @rami_tamin 21:00</div>
+            <div class="meta">오전 25명 완료 · 저녁 20:00 / @rami_tamin 21:00</div>
           </div>
         </div>
 
@@ -575,8 +579,8 @@
           <div class="avatar">🐶</div>
           <div class="body">
             <div class="name">🎨 리틀리·클립실 <small>몽글</small></div>
-            <div class="desc"><b>litt.ly/rami_tamin</b> 프로필 세팅 완료<br>오늘클립 <b>392명</b> · 11-28 23:59 보너스 마감</div>
-            <div class="meta">오늘 안에 끝내야 하는 마감 1건</div>
+            <div class="desc"><b>litt.ly/rami_tamin</b> 프로필 세팅 완료<br>오늘클립 <b>392명</b> · 11-28 23:59 마감 · 오늘 재생 1회</div>
+            <div class="meta">오늘 마감 0건 · 다음은 20:00 스레드 소통</div>
           </div>
         </div>
       </div>
@@ -603,7 +607,7 @@
           <div class="body">
             <div class="name">콩이 <small>📝 블로그실</small></div>
             <div class="desc">초안 쓰고 서식 잡고 조회수 보는 담당.</div>
-            <div class="meta">다음 일 09:00 · 초안 임시저장</div>
+            <div class="meta">오늘 초안 2건 임시저장 완료 · 발행은 보람 님</div>
           </div>
         </div>
         <div class="item">
@@ -611,7 +615,7 @@
           <div class="body">
             <div class="name">몽실 <small>🧵 스레드·인스타실</small></div>
             <div class="desc">반말 톤 유지, 댓글은 담백하게 1~2줄.</div>
-            <div class="meta">다음 일 08:00 · 오전 소통 20명</div>
+            <div class="meta">다음 일 20:00 · 저녁 소통 15명</div>
           </div>
         </div>
         <div class="item">
@@ -627,7 +631,7 @@
           <div class="body">
             <div class="name">몽글 <small>🎨 리틀리·클립실</small></div>
             <div class="desc">리틀리 링크 정리하고 오늘클립 미션 챙기는 담당.</div>
-            <div class="meta">다음 일 23:59 · 보너스 마감</div>
+            <div class="meta">오늘클립 마감 종료 · 오늘 재생 1회</div>
           </div>
         </div>
       </div>
@@ -637,29 +641,41 @@
   <!-- ============ 메모 ============ -->
   <section class="panel" id="panel-memo">
     <div class="card">
-      <h2>오늘 · 11월 28일 (토)</h2>
+      <h2>오늘 · <span id="todayMD2">11월 29일 (일)</span></h2>
       <div style="margin-top:10px">
         <div class="sched">
-          <span class="time">09:45</span>
-          <div class="what">서울오빠 출석체크<small>11,250P</small></div>
+          <span class="time">08:00</span>
+          <div class="what">스레드 오전 소통<small>25명 완료 · @bobo7781 197명</small></div>
         </div>
         <div class="sched">
-          <span class="time">15:30</span>
-          <div class="what">수빈대리 결혼식</div>
+          <span class="time">09:00</span>
+          <div class="what">블로그 초안 임시저장<small>나트랑 VP뱅크 · 12월 달라지는 제도·돈 달력</small></div>
         </div>
         <div class="sched">
-          <span class="time">23:59</span>
-          <div class="what">오늘클립 보너스 마감<small>392명</small></div>
+          <span class="time">09:49</span>
+          <div class="what">서울오빠 출석체크<small>11,350P · 411회</small></div>
+        </div>
+        <div class="sched">
+          <span class="time">12:00</span>
+          <div class="what">수진시티 집들이<small>어린이대공원 · 12:00~13:00</small></div>
+        </div>
+        <div class="sched">
+          <span class="time todo">20:00</span>
+          <div class="what">스레드 저녁 소통<small>15명 · 반말 1~2줄</small></div>
+        </div>
+        <div class="sched">
+          <span class="time todo">21:00</span>
+          <div class="what">@rami_tamin 소통<small>인스타 1,099명</small></div>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <h2>내일 · 11월 29일 (일)</h2>
+      <h2>내일 · <span id="tomorrowMD">11월 30일 (월)</span></h2>
       <div style="margin-top:10px">
         <div class="sched">
-          <span class="time todo">12:00</span>
-          <div class="what">수진시티 집들이</div>
+          <span class="time todo">기한</span>
+          <div class="what">관리비<small>11-30(월) · 아침 브리핑에서 다시 확인</small></div>
         </div>
       </div>
     </div>
@@ -675,11 +691,34 @@
     </div>
   </section>
 
-  <div class="foot">토토 비서실 · 보람 님 전용 대시보드<br>2026-11-28 (토) 기준</div>
+  <div class="foot">토토 비서실 · 보람 님 전용 대시보드<br><span id="todayFull2">2026-11-29 (일)</span> 기준</div>
 </div>
 
 <script>
 (function(){
+  /* ---------- 오늘 날짜·요일 자동 계산 (한국시간 기준) ---------- */
+  var WD = ['일','월','화','수','목','금','토'];
+  function kst(offsetDays){
+    var ms = Date.now() + (9 * 60 * 60 * 1000) + (offsetDays || 0) * 86400000;
+    var d = new Date(ms);
+    return { y:d.getUTCFullYear(), m:d.getUTCMonth() + 1, d:d.getUTCDate(), w:d.getUTCDay() };
+  }
+  function pad2(n){ return (n < 10 ? '0' : '') + n; }
+  function mdLabel(p){ return p.m + '월 ' + p.d + '일 (' + WD[p.w] + ')'; }
+  function fullLabel(p){ return p.y + '-' + pad2(p.m) + '-' + pad2(p.d) + ' (' + WD[p.w] + ')'; }
+
+  var today = kst(0), tomorrow = kst(1);
+  ['todayFull','todayFull2'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el){ el.textContent = fullLabel(today); }
+  });
+  ['todayMD','todayMD2'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el){ el.textContent = mdLabel(today); }
+  });
+  var tm = document.getElementById('tomorrowMD');
+  if(tm){ tm.textContent = mdLabel(tomorrow); }
+
   /* ---------- tab switching ---------- */
   var tabs = document.getElementById('tabs').querySelectorAll('.tab');
   tabs.forEach(function(btn){
@@ -700,66 +739,69 @@
       sub:'4개 파트 총괄 · 지시와 검수', tag:'🟢 가동 중', tagClass:'',
       rows:[
         ['가동 파트','4개 파트 전부'],
-        ['다음 지시','08:00 스레드 오전 소통'],
-        ['검수 대기','09:00 블로그 초안'],
-        ['마감 임박','오늘클립 23:59']
+        ['오늘 완료','블로그 2건 · 소통 25명'],
+        ['다음 지시','20:00 스레드 저녁 15명'],
+        ['오후 일정','12:00 수진시티 집들이']
       ],
       extraTitle:'오늘 지휘 순서',
       timeline:[
-        ['08:00','스레드 오전 소통 (20명)', true],
-        ['09:00','블로그 초안 작성·검수', false],
-        ['09:45','서울오빠 출석체크 11,250P', false],
-        ['15:30','수빈대리 결혼식', false]
+        ['08:00','스레드 오전 소통 25명 ✅', false],
+        ['09:00','블로그 초안 2건 임시저장 ✅', false],
+        ['09:49','서울오빠 출석체크 11,350P ✅', false],
+        ['12:00','수진시티 집들이', true],
+        ['20:00','스레드 저녁 소통 15명', false]
       ]
     },
     meeting: {
       emoji:'☕', name:'회의실', chip:'☕ 회의실', title:'회의실 · 오늘의 브리핑',
-      sub:'원형 테이블에서 하루 순서를 정합니다', tag:'5개 안건', tagClass:'pink',
+      sub:'원형 테이블에서 하루 순서를 정합니다', tag:'6개 안건', tagClass:'pink',
       rows:[
         ['모인 파트','블로그 · SNS · 소싱 · 클립'],
-        ['첫 안건','08:00 스레드 오전 소통'],
-        ['마지막 안건','23:59 오늘클립 마감'],
-        ['오후 일정','15:30 수빈대리 결혼식']
+        ['이미 끝난 안건','소통 · 초안 · 출석체크'],
+        ['다음 안건','12:00 수진시티 집들이'],
+        ['마지막 안건','21:00 @rami_tamin 소통']
       ],
       extraTitle:'회의 안건',
       timeline:[
-        ['08:00','스레드 오전 소통 20명', true],
-        ['09:00','블로그 초안 → 임시저장', false],
-        ['09:45','서울오빠 출석체크', false],
-        ['15:30','수빈대리 결혼식', false],
-        ['23:59','오늘클립 보너스 마감', false]
+        ['08:00','스레드 오전 소통 25명', false],
+        ['09:00','블로그 초안 2건 → 임시저장', false],
+        ['09:49','서울오빠 출석체크 11,350P', false],
+        ['12:00','수진시티 집들이', true],
+        ['20:00','스레드 저녁 소통 15명', false],
+        ['21:00','@rami_tamin 소통', false]
       ]
     },
     blog: {
       emoji:'📝', name:'블로그실', chip:'📝 블로그실', title:'📝 블로그실 · 콩이',
       sub:'네이버 「오늘을 채우는 작은 순간들♡」', tag:'🟢 가동 중', tagClass:'',
       rows:[
-        ['어제 조회','251회 <em>+83.2%</em>'],
-        ['오늘 초안','09:00 · 매일 자동'],
+        ['어제 조회','208회'],
+        ['오늘 초안','2건 임시저장 완료'],
         ['검수','엔동이 + 제미나이'],
         ['발행 범위','임시저장까지만']
       ],
-      bar:{label:'어제 대비 상승', value:'+83.2%', pct:83, cls:''},
-      extraTitle:'다음 예약',
+      bar:{label:'오늘 초안', value:'2건 완료', pct:100, cls:'sage'},
+      extraTitle:'오늘 소화한 초안',
       timeline:[
-        ['09:00','오늘 초안 작성 → 임시저장', true],
-        ['10:00','제미나이 검수 · 서식 점검', false]
+        ['완료','나트랑 VP뱅크 ATM 인출', false],
+        ['완료','12월 달라지는 제도·돈 달력', false],
+        ['다음','발행은 보람 님 손에서', true]
       ]
     },
     sns: {
       emoji:'🧵', name:'스레드·인스타실', chip:'🧵 스레드·인스타실', title:'🧵 스레드·인스타실 · 몽실',
       sub:'@bobo7781 · @rami_tamin', tag:'🟢 가동 중', tagClass:'',
       rows:[
-        ['@bobo7781','168명 <em>/ 목표 1,000</em>'],
-        ['@rami_tamin','1,097명'],
-        ['소통 시간','08:00 · 20:00'],
-        ['@rami_tamin 소통','21:00']
+        ['@bobo7781','197명 <em>/ 목표 1,000</em>'],
+        ['@rami_tamin','1,099명'],
+        ['오전 소통','25명 완료'],
+        ['남은 창','20:00 · 21:00']
       ],
-      bar:{label:'@bobo7781 목표까지', value:'16.8%', pct:16.8, cls:''},
+      bar:{label:'@bobo7781 목표까지', value:'19.7%', pct:19.7, cls:''},
       extraTitle:'오늘 소통 창',
       timeline:[
-        ['08:00','오전 소통 20명', true],
-        ['20:00','저녁 소통 15명', false],
+        ['08:00','오전 소통 25명 ✅', false],
+        ['20:00','저녁 소통 15명', true],
         ['21:00','@rami_tamin 소통', false]
       ]
     },
@@ -781,31 +823,33 @@
     },
     littly: {
       emoji:'🎨', name:'리틀리·클립실', chip:'🎨 리틀리·클립실', title:'🎨 리틀리·클립실 · 몽글',
-      sub:'litt.ly/rami_tamin · 오늘클립', tag:'마감 임박', tagClass:'warn',
+      sub:'litt.ly/rami_tamin · 오늘클립', tag:'마감 종료', tagClass:'warn',
       rows:[
         ['리틀리','프로필 세팅 완료'],
-        ['오늘클립','392명'],
-        ['보너스 마감','11-28 23:59'],
-        ['남은 일','오늘 안에 1건']
+        ['오늘클립','392명 (11-28 마감)'],
+        ['오늘 클립 재생','1회'],
+        ['남은 일','저녁 소통 2창']
       ],
       extraTitle:'오늘 할 일',
       timeline:[
         ['완료','litt.ly/rami_tamin 프로필 세팅', false],
-        ['23:59','오늘클립 보너스 마감', true]
+        ['완료','오늘클립 보너스 마감 대응', false],
+        ['20:00','스레드 저녁 소통 · 21:00 인스타', true]
       ]
     },
     lounge: {
       emoji:'🛋️', name:'라운지', chip:'🛋️ 라운지', title:'🛋️ 라운지 · 잠깐 쉬어가는 자리',
       sub:'오늘의 마감과 내일 일정을 봅니다', tag:'여유', tagClass:'pink',
       rows:[
-        ['오늘 마감','오늘클립 23:59'],
-        ['오늘 일정','15:30 수빈대리 결혼식'],
-        ['내일','12:00 수진시티 집들이'],
-        ['적립','서울오빠 11,250P']
+        ['오후 일정','12:00 수진시티 집들이'],
+        ['다음 창','20:00 저녁 소통 15명'],
+        ['내일','11-30(월) 관리비'],
+        ['적립','서울오빠 11,350P']
       ],
-      extraTitle:'내일 미리보기',
+      extraTitle:'남은 하루',
       timeline:[
-        ['12:00','수진시티 집들이', true],
+        ['12:00','수진시티 집들이 (어린이대공원)', true],
+        ['20:00','스레드 저녁 소통 15명', false],
         ['21:00','@rami_tamin 소통', false]
       ]
     }
